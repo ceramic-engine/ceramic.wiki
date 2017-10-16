@@ -1,0 +1,1 @@
+This page explains how ceramic project files work and which options are available.
