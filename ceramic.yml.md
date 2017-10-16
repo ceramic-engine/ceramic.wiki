@@ -1,6 +1,6 @@
 This page explains how ceramic project files work and which options are available.
 
-## YAML markup language
+# YAML markup language
 
 Project files in **ceramic** are written in [YAML markup language](http://yaml.org/).
 Here is a minimal example of a **ceramic** app project file:
@@ -14,9 +14,9 @@ app:
     version: '1.0'
 ```
 
-## Reference
+# Reference
 
-### Haxe libraries
+## Haxe libraries
 
 You can add haxe library dependencies with the `libs:` options.
 
