@@ -1,6 +1,6 @@
 This page explains how ceramic project files work and which options are available.
 
-# YAML markup language
+# Project file: ceramic.yml
 
 Project files in **ceramic** are written in [YAML markup language](http://yaml.org/).
 Here is a minimal example of a **ceramic** app project file:
@@ -13,6 +13,8 @@ app:
     author: My Company
     version: '1.0'
 ```
+
+It is typically located in your **ceramic** project root directory.
 
 # Reference
 
