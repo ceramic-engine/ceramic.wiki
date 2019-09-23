@@ -3,5 +3,5 @@
 Getting started
 
 * [Setup](Setup)
-* [Your first project](Your-first-project)
+* [Your First Project](Your-First-Project)
 * [Using Visual Studio Code](Using-Visual-Studio-Code)
