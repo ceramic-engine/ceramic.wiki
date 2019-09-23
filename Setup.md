@@ -13,7 +13,7 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 Open a **Terminal** and paste:
 
 ```bash
-curl -L https://github.com/ceramic-engine/ceramic/releases/download/dev01/ceramic.zip -o ceramic.zip
+curl -L https://github.com/ceramic-engine/ceramic/releases/download/dev01/ceramic-mac.zip -o ceramic.zip
 unzip ceramic.zip
 rm ceramic.zip
 cd ceramic/tools
