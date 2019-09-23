@@ -1,5 +1,3 @@
-# Your First Project
-
 Almost everything in ceramic can be done with command line.
 
 ### Create your first ceramic project from Terminal
@@ -21,4 +19,4 @@ ceramic luxe run web
 
 --- 
 
-Next: [Using Visual Studio Code](UsingVSCode)
+Next: [Using Visual Studio Code](Using Visual Studio Code)
