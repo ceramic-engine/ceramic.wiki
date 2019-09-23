@@ -31,7 +31,3 @@ Soon
 ## Windows
 
 Soon
-
----
-
-Next: [Getting Started](getting-started.md)
