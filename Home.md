@@ -1,4 +1,4 @@
-# Ceramic Documentation
+# Ceramic
 
 Getting started
 
