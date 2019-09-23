@@ -1,3 +1,5 @@
+# Ceramic Documentation
+
 Getting started
 
 * [Setup](Setup)
