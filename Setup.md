@@ -4,7 +4,7 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 
 ### Prerequisite: install Haxe
 
-You must install Haxe on your computer. Simply download and install [latest version from here](https://haxe.org/download/version/4.0.0-rc.5/)
+[Download and install latest version from haxe.org](https://haxe.org/download/version/4.0.0-rc.5/)
 
 ## Mac
 
