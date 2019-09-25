@@ -55,6 +55,7 @@ Open a **Terminal** (Unix) or **Powershell** (Windows) and paste:
 ```bash
 git clone --recursive https://github.com/ceramic-engine/ceramic.git
 cd ceramic/tools
+npm install
 ./ceramic link
 cd ../..
 ceramic
