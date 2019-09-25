@@ -37,3 +37,7 @@ You should now have you project ready to be worked on through _Visual Studio Cod
 Press (CMD+Shift+B / CTRL+Shift+B) to compile and run the project. **It should work!**
 
 Thanks to the [Tasks chooser](https://marketplace.visualstudio.com/items?itemName=jeremyfa.tasks-chooser) extension, you can choose which target to run by selecting it in the status bar.
+
+--- 
+
+Next: [Native Setup](Native-Setup)
