@@ -18,3 +18,7 @@ You should then be able to build a native windows app when you select _Build/Run
 ## Linux
 
 _Soon_
+
+--- 
+
+Next: [C++ Setup](C++-Setup)
