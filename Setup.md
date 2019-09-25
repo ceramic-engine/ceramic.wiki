@@ -10,7 +10,7 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 
 ## Mac
 
-⚠️ The release below is a test release, you are advised to installe the development version for now by following **[Dev version from Git](#install-ceramic-from-git)** install instructions.
+⚠️ The release below is a test release, you are advised to install the development version for now by following **[Dev version from Git](#install-ceramic-from-git)** install instructions.
 
 Open a **Terminal** and paste:
 
