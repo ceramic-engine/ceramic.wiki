@@ -1,6 +1,6 @@
 In order to use **ceramic**, you need to install the `ceramic` tool command.
 
-⚠️ At the moment, **ceramic** tool is only mostly tested on Mac OS X  Support is partial on Windows and Linux but should be complete soon, thanks to using [Node.js](https://nodejs.org) and [Haxe](http://haxe.org/) which are two cross platform tools.
+⚠️ At the moment, **ceramic** tool is only mostly tested on Mac OS X. Support is partial on Windows and Linux but should be complete soon, thanks to using [Node.js](https://nodejs.org) and [Haxe](http://haxe.org/) which are two cross platform tools.
 
 ### Prerequisite: install Haxe
 
