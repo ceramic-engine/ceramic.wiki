@@ -1,3 +1,6 @@
+title: C++ Setup
+---
+
 Basic setup allows to build apps with _web_ target and run these through _electron_.
 
 In order to build native apps (C++ target), additional setup is required
