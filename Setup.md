@@ -12,7 +12,7 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 
 ⚠️ The release below is a test release, you are advised to install the development version for now by following **[Dev version from Git](#install-ceramic-from-git)** install instructions.
 
-Open a **Terminal** and paste:
+* Open a **Terminal** and paste:
 
 ```bash
 curl -L https://github.com/ceramic-engine/ceramic/releases/download/dev01/ceramic-mac.zip -o ceramic.zip
@@ -50,7 +50,7 @@ ceramic
 
 ### Install ceramic from git
 
-Open a **Terminal** (Unix) or **Powershell** (Windows) and paste:
+* Open a **Terminal** (Unix) or **Powershell** (Windows) and paste:
 
 ```bash
 git clone --recursive https://github.com/ceramic-engine/ceramic.git
