@@ -3,7 +3,7 @@ Getting started
 * [Setup](Setup)
 * [Your First Project](Your-First-Project)
 * [Using Visual Studio Code](Using-Visual-Studio-Code)
-* [C++ Setup](C++-Setup)
+* [Native/C++ Setup](Native-CPP-Setup)
 
 Reference
 
