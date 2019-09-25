@@ -1,6 +1,6 @@
 In order to use **ceramic**, you need to install the `ceramic` tool command.
 
-⚠️ At the moment, **ceramic** tool is only supported on Mac OS X but it will sonn be usable on Windows and Linux, thanks to using [Node.js](https://nodejs.org) and [Haxe](http://haxe.org/) which are two cross platform tools.
+⚠️ At the moment, **ceramic** tool is only mostly tested on Mac OS X  Support is partial on Windows and Linux but should be complete soon, thanks to using [Node.js](https://nodejs.org) and [Haxe](http://haxe.org/) which are two cross platform tools.
 
 ### Prerequisite: install Haxe
 
@@ -9,6 +9,8 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 ℹ️ ceramic comes with its own haxe binaries, but Haxe still needs to be installed on your machine to ensure IDE (Visual Studio Code) will work as expected. Installing latest version will ensure you get newest code completion features with your code editor.
 
 ## Mac
+
+⚠️ The release below is a test release, you are advised to installe the development version for now by following **Dev version from Git** install instructions.
 
 Open a **Terminal** and paste:
 
@@ -22,7 +24,7 @@ cd ../..
 ceramic
 ```
 
-You should now be able to run **ceramic** from any directory in **Terminal**:
+You should now be able to run **ceramic** command from anywhere:
 
 ```
 ceramic
@@ -30,11 +32,39 @@ ceramic
 
 ## Linux
 
-Soon
+* Follow **Dev version from Git** install instructions for now
 
 ## Windows
 
-Soon
+* Follow **Dev version from Git** install instructions for now
+
+## Dev version from Git
+
+### Install node.js
+
+ * [Download and install latest version from nodejs.org](https://nodejs.org/en/download/)
+
+### Install Git if needed
+
+ * If not already available on your machine, [install Git from git-scm.com](https://git-scm.com/downloads)
+
+### Install ceramic from git
+
+Open a **Terminal** (Unix) or **Powershell** (Windows) and paste:
+
+```bash
+git clone --recursive https://github.com/ceramic-engine/ceramic.git
+cd ceramic/tools
+./ceramic link
+cd ../..
+ceramic
+```
+
+You should now be able to run **ceramic** command from anywhere:
+
+```
+ceramic
+```
 
 ---
 
