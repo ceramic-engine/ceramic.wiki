@@ -32,11 +32,11 @@ ceramic
 
 ## Linux
 
-* Follow **Dev version from Git** install instructions for now
+* Follow **[Dev version from Git](#install-ceramic-from-git)** install instructions for now
 
 ## Windows
 
-* Follow **Dev version from Git** install instructions for now
+* Follow **[Dev version from Git](#install-ceramic-from-git)** install instructions for now
 
 ## Dev version from Git
 
