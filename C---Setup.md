@@ -1,0 +1,20 @@
+Basic setup allows to build apps with _web_ target and run these through _electron_.
+
+In order to build native apps (C++ target), additional setup is required
+
+## Mac
+
+* [Install Xcode from the Mac App Store](https://apps.apple.com/fr/app/xcode/id497799835?mt=12)
+
+You should then be able to build a native mac app when you select _Build/Run Mac_ from _Visual Studio Code's task chooser_.
+
+## Windows
+
+* Install [OpenAL](https://www.openal.org/downloads/), required to compile your app. Not needed for final users.
+* Install [Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+
+You should then be able to build a native windows app when you select _Build/Run Windows_ from _Visual Studio Code's task chooser_.
+
+## Linux
+
+_Soon_
