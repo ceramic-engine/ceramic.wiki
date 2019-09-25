@@ -39,4 +39,4 @@ Thanks to the [Tasks chooser](https://marketplace.visualstudio.com/items?itemNam
 
 --- 
 
-Next: [Native Setup](Native-Setup)
+Next: [Platform Setup](Platform-Setup)
