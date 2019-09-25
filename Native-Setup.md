@@ -11,7 +11,7 @@ You should then be able to build a native mac app when you select _Build/Run Mac
 ## Windows
 
 * Install [OpenAL](https://www.openal.org/downloads/), required to compile your app. Not needed for final users.
-* Install [Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+* Install [Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) with Visual C++ build tools (2019 version should be fine).
 
 You should then be able to build a native windows app when you select _Build/Run Windows_ from _Visual Studio Code's task chooser_.
 
