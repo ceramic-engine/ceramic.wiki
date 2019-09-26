@@ -6,7 +6,7 @@ In order to build native apps (C++ target) and for additional platforms, specifi
 
 _Building for mac can only be done from mac_
 
-* [Install Xcode from the Mac App Store](https://apps.apple.com/fr/app/xcode/id497799835?mt=12)
+* Install [Xcode from the Mac App Store](https://apps.apple.com/fr/app/xcode/id497799835?mt=12)
 
 You should then be able to build a native mac app when you select _Build/Run Mac_ from _Visual Studio Code's task chooser_.
 
