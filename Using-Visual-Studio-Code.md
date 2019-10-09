@@ -31,7 +31,7 @@ Alternatively, do it by browsing the [Extension Marketplace](https://code.visual
 code hello
 ```
 
-You should now have you project ready to be worked on through _Visual Studio Code_
+You should now have your project ready to be worked on through _Visual Studio Code_
 
 * Press (CMD+Shift+B / CTRL+Shift+B) to compile and run the project. **It should work!**
 
