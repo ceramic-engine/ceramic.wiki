@@ -25,7 +25,7 @@ Alternatively, do it by browsing the [Extension Marketplace](https://code.visual
 
 ## Open the project you created from Terminal
 
-* Drag you `hello` app onto _Visual Studio Code_ icon or type:
+* Drag your `hello` app onto _Visual Studio Code_ icon or type:
 
 ```bash
 code hello
