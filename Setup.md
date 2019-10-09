@@ -10,25 +10,7 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 
 ## Mac
 
-⚠️ The release below is a test release, you are advised to install the development version for now by following **[Dev version from Git](#install-ceramic-from-git)** install instructions.
-
-* Open a **Terminal** and paste:
-
-```bash
-curl -L https://github.com/ceramic-engine/ceramic/releases/download/dev01/ceramic-mac.zip -o ceramic.zip
-unzip ceramic.zip
-rm ceramic.zip
-cd ceramic/tools
-./ceramic link
-cd ../..
-ceramic
-```
-
-You should now be able to run **ceramic** command from anywhere:
-
-```
-ceramic
-```
+* Follow **[Dev version from Git](#install-ceramic-from-git)** install instructions for now
 
 ## Linux
 
