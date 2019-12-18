@@ -37,7 +37,7 @@ _Building for android can only be done from mac for now, but will soon be possib
 * Install [Android Studio](https://developer.android.com/studio)
 * Install [Android NDK r15c](https://developer.android.com/ndk/downloads/older_releases.html)
 
-You might need to add some environment variables to let HXCPP find where Android SDK/NDK is located (these step will be documented at some point).
+You might need to add some environment variables to let HXCPP find where Android SDK/NDK is located (these steps will be documented at some point).
 
 Also note that Android NDK r15c will be replaced by a newer version when HXCPP support for it is updated. You may also need to disable Gatekeeper on macOS Catalina to make it work at the moment:
 
