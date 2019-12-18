@@ -10,6 +10,8 @@ _Building for mac can only be done from mac_
 
 You should then be able to build a native mac app when you select _Build/Run Mac_ from _Visual Studio Code's task chooser_.
 
+_Being able to generate an Xcode project for mac is in the works, allowing to perform proper debug/profiling with Instruments etc..._
+
 ## Windows
 
 _Building for windows can only be done from windows_
@@ -21,11 +23,29 @@ You should then be able to build a native windows app when you select _Build/Run
 
 ## iOS
 
-_Soon_
+_Building for ios can only be done from mac_
+
+* Install [Xcode from the Mac App Store](https://apps.apple.com/fr/app/xcode/id497799835?mt=12)
+* Install [Cocoapods](https://cocoapods.org/)
+
+You should then be able to generate and open a native Xcode ios project when you select _Build/Run iOS_ from _Visual Studio Code's task chooser_.
 
 ## Android
 
-_Soon_
+_Building for android can only be done from mac for now, but will soon be possible on windows as well_
+
+* Install [Android Studio](https://developer.android.com/studio)
+* Install [Android NDK r15c](https://developer.android.com/ndk/downloads/older_releases.html)
+
+You might need to add some environment variables to let HXCPP find where Android SDK/NDK is located (these step will be documented at some point).
+
+Also note that Android NDK r15c will be replaced by a newer version when HXCPP support for it is updated. You may also need to disable Gatekeeper on macOS Catalina to make it work at the moment:
+
+```bash
+sudo spctl --master-disable
+```
+
+You should then be able to generate and open a native Android Studio project when you select _Build/Run Android_ from _Visual Studio Code's task chooser_.
 
 ## Linux
 
