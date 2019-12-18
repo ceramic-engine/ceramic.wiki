@@ -32,7 +32,7 @@ You should then be able to generate and open a native Xcode ios project when you
 
 ## Android
 
-_Building for android can only be done from mac for now, but will soon be possible on windows as well_
+_Building for android can only be done from mac or linux for now, but will soon be possible on windows as well_
 
 * Install [Android Studio](https://developer.android.com/studio)
 * Install [Android NDK r15c](https://developer.android.com/ndk/downloads/older_releases.html)
