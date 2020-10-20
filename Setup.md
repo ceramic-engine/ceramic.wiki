@@ -39,7 +39,7 @@ git clone --recursive https://github.com/ceramic-engine/ceramic.git
 cd ceramic/tools
 npm install
 ./ceramic link
-cd ../tools
+cd ../runner
 npm install
 cd ../..
 ceramic
