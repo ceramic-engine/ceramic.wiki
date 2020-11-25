@@ -6,7 +6,7 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 
 [Download and install latest version from haxe.org](https://haxe.org/download/version/4.0.0-rc.5/)
 
-ℹ️ ceramic comes with its own haxe binaries, but Haxe still needs to be installed on your machine to ensure IDE (Visual Studio Code) will work as expected. Installing latest version will ensure you get newest code completion features with your code editor.
+ℹ️  ceramic comes with its own haxe binaries, but Haxe still needs to be installed on your machine to ensure IDE (Visual Studio Code) will work as expected. Installing latest version will ensure you get newest code completion features with your code editor.
 
 ## Mac
 
