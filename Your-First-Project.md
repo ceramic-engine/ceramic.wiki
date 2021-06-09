@@ -6,7 +6,7 @@ Almost everything in ceramic can be done with command line.
 ceramic init --name hello
 ```
 
-This will initialize a project.
+This will create an empty project.
 
 ### Run your project
 
