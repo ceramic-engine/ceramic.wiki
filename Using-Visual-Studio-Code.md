@@ -9,19 +9,9 @@ The code editor of choice for **ceramic** projects is **Visual Studio Code**.
 ## Install required VS Code extensions
 
 * Install [Haxe](https://marketplace.visualstudio.com/items?itemName=nadako.vshaxe) extension.
-* Install [Tasks chooser](https://marketplace.visualstudio.com/items?itemName=jeremyfa.tasks-chooser) extension.
+* Install [Tasks chooser](https://marketplace.visualstudio.com/items?itemName=jeremyfa.ceramic) extension.
 
-Can be done from Visual Studio Code, then launch VS Code Quick Open (CMD+P / CTRL+P) and type:
-
-```
-ext install vshaxe
-```
-
-```
-ext install tasks-chooser
-```
-
-Alternatively, do it by browsing the [Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-gallery) within VS Code.
+You can do it by browsing the [Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-gallery) within VS Code.
 
 ## Open the project you created from Terminal
 
@@ -33,9 +23,7 @@ code hello
 
 You should now have your project ready to be worked on through _Visual Studio Code_
 
-* Press (CMD+Shift+B / CTRL+Shift+B) to compile and run the project. **It should work!**
-
-Thanks to the [Tasks chooser](https://marketplace.visualstudio.com/items?itemName=jeremyfa.tasks-chooser) extension, you can choose which target to run by selecting it in the status bar.
+* Press (CMD+Shift+B / CTRL+Shift+B) to compile and run the project, choose `ceramic: active configuration`. **It should work!**
 
 --- 
 
