@@ -10,10 +10,6 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 
 Follow the instructions on [ceramic haxelib page](https://lib.haxe.org/p/ceramic/).
 
-```
-haxelib install ceramic
-```
-
 ## Install development version from Git
 
 Do this only if you want to modify ceramic. Otherwise, installing ceramic via haxelib instead is recommended.
