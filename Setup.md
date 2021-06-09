@@ -1,30 +1,29 @@
 In order to use **ceramic**, you need to install the `ceramic` tool command.
 
-⚠️ At the moment, **ceramic** tool is only mostly tested on Mac OS X. Support is partial on Windows and Linux but should be complete soon, thanks to using [Node.js](https://nodejs.org) and [Haxe](http://haxe.org/) which are two cross platform tools.
-
 ### Prerequisite: install Haxe
 
 [Download and install latest version from haxe.org](https://haxe.org/download/version/4.0.0-rc.5/)
 
-ℹ️  ceramic comes with its own haxe binaries, but Haxe still needs to be installed on your machine to ensure IDE (Visual Studio Code) will work as expected. Installing latest version will ensure you get newest code completion features with your code editor.
+ℹ️ Ceramic comes with its own haxe binaries, but Haxe still needs to be installed on your machine to ensure IDE (Visual Studio Code) will work as expected. Installing latest version will ensure you get newest code completion features with your code editor.
 
-## Mac
+## Install ceramic via haxelib (recommended)
 
-* Follow **[Dev version from Git](#install-ceramic-from-git)** install instructions for now
+Follow the instructions on [ceramic haxelib page](https://lib.haxe.org/p/ceramic/).
 
-## Linux
+```
+haxelib install ceramic
+```
 
-* Follow **[Dev version from Git](#install-ceramic-from-git)** install instructions for now
+## Install development version from Git
 
-## Windows
-
-* Follow **[Dev version from Git](#install-ceramic-from-git)** install instructions for now
-
-## Dev version from Git
+Do this only if you want to modify ceramic. Otherwise, installing ceramic via haxelib instead is recommended.
 
 ### Install node.js
 
- * [Download and install latest version from nodejs.org](https://nodejs.org/en/download/)
+ * [Download and install node v10.16.3](https://nodejs.org/dist/v10.16.3/)
+
+ℹ️ be sure to use this exact version of node (v10.16.3) to install ceramic. Ceramic may not work as expected otherwise.
+This is only required during installation however.
 
 ### Install Git if needed
 
@@ -38,10 +37,12 @@ In order to use **ceramic**, you need to install the `ceramic` tool command.
 git clone --recursive https://github.com/ceramic-engine/ceramic.git
 cd ceramic/tools
 npm install
+./npm install
+./npm audit fix
 ./ceramic link
 cd ../runner
-npm install
-cd ../..
+../tools/npm install
+cd ..
 ceramic
 ```
 
