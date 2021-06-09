@@ -34,11 +34,11 @@ You should then be able to generate and open a native Xcode ios project when you
 _Building for android can only be done from mac or linux for now, but will soon be possible on windows as well_
 
 * Install [Android Studio](https://developer.android.com/studio)
-* Install [Android NDK r15c](https://developer.android.com/ndk/downloads/older_releases.html)
+* Install [Android NDK r15c](https://developer.android.com/ndk/downloads/older_releases.html) or [latest NDK LTS](https://developer.android.com/ndk/downloads#lts-downloads)
 
 You might need to add some environment variables to let HXCPP find where Android SDK/NDK is located (these steps will be documented at some point).
 
-Also note that Android NDK r15c will be replaced by a newer version when HXCPP support for it is updated. You may also need to disable Gatekeeper on macOS Catalina to make it work at the moment:
+Also note that if you are using Android NDK r15c, you need to add `ceramic_android_use_gcc` define to `ceramic.yml`. You may also need to disable Gatekeeper on macOS Catalina or above to make it work:
 
 ```bash
 sudo spctl --master-disable
