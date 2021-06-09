@@ -16,7 +16,6 @@ _Being able to generate an Xcode project for mac is in the works, allowing to pe
 
 _Building for windows can only be done from windows_
 
-* Install [OpenAL](https://www.openal.org/downloads/), required for now, might change later.
 * Install [Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) with Visual C++ build tools (2019 version should be fine).
 
 You should then be able to build a native windows app when you select _Build/Run Windows_ from _Visual Studio Code's task chooser_.
