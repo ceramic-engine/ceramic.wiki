@@ -9,7 +9,7 @@ The code editor of choice for **ceramic** projects is **Visual Studio Code**.
 ## Install required VS Code extensions
 
 * Install [Haxe](https://marketplace.visualstudio.com/items?itemName=nadako.vshaxe) extension.
-* Install [Tasks chooser](https://marketplace.visualstudio.com/items?itemName=jeremyfa.ceramic) extension.
+* Install [Ceramic](https://marketplace.visualstudio.com/items?itemName=jeremyfa.ceramic) extension.
 
 You can do it by browsing the [Extension Marketplace](https://code.visualstudio.com/docs/editor/extension-gallery) within VS Code.
 
