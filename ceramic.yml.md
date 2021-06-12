@@ -70,6 +70,9 @@ app:
 
 ## Conditional compilation
 
+We can create settings that will only be applied on some conditions.
+The example below adds some HXML and defines only when building for ios.
+
 ```yaml
 app:
 
