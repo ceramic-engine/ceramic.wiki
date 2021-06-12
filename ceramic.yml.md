@@ -39,3 +39,45 @@ Specified libs can be installed by **ceramic** by running in your project direct
 ```bash
 ceramic libs
 ```
+
+## Defines
+
+You can add defines that may affect how you project is built.
+These defines will be applied to generated haxe build file as well (HXML)
+
+```yaml
+app:
+
+    # ...
+
+    defines:
+        - some_define # This is equivalent to adding -D some_define to some HXML file
+        - some_value: 'my value' # A define with an explicit value
+```
+
+## Custom HXML
+
+You can add custom raw HXML using `hxml:` property.
+
+```yaml
+app:
+
+    # ...
+
+    hxml:
+        --macro some.Macro.init()
+```
+
+## Conditional compilation
+
+```yaml
+app:
+
+    # ...
+
+    if ios:
+        +hxml: |
+            --macro some.Macro.runForIos()
+        +defines:
+            - some_flag_only_on_ios
+```
