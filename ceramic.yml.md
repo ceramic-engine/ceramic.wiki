@@ -52,7 +52,7 @@ app:
 
     defines:
         - some_define # This is equivalent to adding -D some_define to some HXML file
-        - some_value: 'my value' # A define with an explicit value
+        - some_other_define: 'my value' # A define with an explicit value
 ```
 
 ## Custom HXML
