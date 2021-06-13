@@ -1,6 +1,6 @@
 # Ceramic
 
-Introduction articles
+Introduction articles (reading these first is recommended)
 
 * [Discover ceramic, a cross-platform and open-source 2D framework](https://jeremyfa.com/what-is-ceramic-engine/)
 * [Getting started with ceramic](https://jeremyfa.com/getting-started-with-ceramic/)
