@@ -54,4 +54,10 @@ Install required dependencies:
 sudo apt-get install libasound2-dev libx11-dev libxext-dev libxi-dev libxrandr-dev libxinerama-dev
 ```
 
-You should then be able to build a native linux app when you select _Build/Run Linux from _Visual Studio Code.
+You should then be able to build a native linux app when you select _Build/Run Linux from _Visual Studio Code_.
+
+## Unity
+
+* Download Unity Hub and install Unity 2020.LTS
+
+You should then be able to export a Unity project when you select _Build/Run Unity from _Visual Studio Code_.
