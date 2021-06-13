@@ -18,7 +18,7 @@ _Building for windows can only be done from windows_
 
 * Install [Visual Studio Community](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx) with Visual C++ build tools (2019 version should be fine).
 
-You should then be able to build a native windows app when you select _Build/Run Windows_ from _Visual Studio Code.
+You should then be able to build a native windows app when you select _Build/Run Windows_ from _Visual Studio Code_.
 
 ## iOS
 
@@ -27,7 +27,7 @@ _Building for ios can only be done from mac_
 * Install [Xcode from the Mac App Store](https://apps.apple.com/fr/app/xcode/id497799835?mt=12)
 * Install [Cocoapods](https://cocoapods.org/)
 
-You should then be able to generate and open a native Xcode ios project when you select _Build/Run iOS_ from _Visual Studio Code.
+You should then be able to generate and open a native Xcode ios project when you select _Build/Run iOS_ from _Visual Studio Code_.
 
 ## Android
 
@@ -44,7 +44,7 @@ Also note that if you are using Android NDK r15c, you need to add `ceramic_andro
 sudo spctl --master-disable
 ```
 
-You should then be able to generate and open a native Android Studio project when you select _Build/Run Android_ from _Visual Studio Code.
+You should then be able to generate and open a native Android Studio project when you select _Build/Run Android_ from _Visual Studio Code_.
 
 ## Linux
 
