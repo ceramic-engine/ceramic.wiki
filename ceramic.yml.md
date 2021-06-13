@@ -64,7 +64,7 @@ app:
 
     # ...
 
-    hxml:
+    hxml: |
         --macro some.Macro.init()
 ```
 
