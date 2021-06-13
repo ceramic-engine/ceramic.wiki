@@ -84,3 +84,21 @@ app:
         +defines:
             - some_flag_only_on_ios
 ```
+
+## Adding plugins
+
+Your ceramic project can be extended with plugins. Use `plugins` to add plugins
+
+```yaml
+app:
+
+    # ...
+
+    plugins:
+        - arcade # enable arcade physics
+        - spine # enable spine animations (you need a valid Spine license if you want to use that one)
+```
+
+Ceramic's built-in plugins are located here: https://github.com/ceramic-engine/ceramic/tree/master/plugins
+
+You can also create your own plugins and put these inside a local `plugins/` folder at the root of your project.
