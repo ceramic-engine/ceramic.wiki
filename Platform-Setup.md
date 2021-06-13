@@ -58,6 +58,6 @@ You should then be able to build a native linux app when you select _Build/Run L
 
 ## Unity
 
-* Download Unity Hub and install Unity 2020.LTS
+* [Download Unity Hub](https://unity3d.com/get-unity/download) and install Unity 2020.LTS
 
 You should then be able to export a Unity project when you select _Build/Run Unity from _Visual Studio Code_.
