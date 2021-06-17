@@ -58,6 +58,17 @@ You should then be able to build a native linux app when you select _Build/Run L
 
 ## Unity
 
+_Building for unity can be done from mac and windows. Linux is planned but not implemented yet._
+
 * [Download Unity Hub](https://unity3d.com/get-unity/download) and install Unity 2020.LTS
 
 You should then be able to export a Unity project when you select _Build/Run Unity_ from _Visual Studio Code_.
+
+If you installed Unity on a non-standard path, you can specify the path to your Unity installation inside your project's `ceramic.yml`:
+
+```yaml
+app:
+
+    unity:
+        path: 'C:/Path/To/Your/Unity/Editor/'
+```
