@@ -40,6 +40,19 @@ Specified libs can be installed by **ceramic** by running in your project direct
 ceramic libs
 ```
 
+## Paths
+
+Add additional source paths:
+
+```yaml
+app:
+
+    # ...
+
+    paths:
+        - some/directory
+```
+
 ## Defines
 
 You can add defines that may affect how you project is built.
@@ -83,6 +96,10 @@ app:
             --macro some.Macro.runForIos()
         +defines:
             - some_flag_only_on_ios
+
+    if web:
+        +defines:
+            - js-source-map
 ```
 
 Note: the `+` character before `hxml` and `defines` specifies that we _append_ content to the existing settings. This means `some_flag_only_on_ios` will be added to the current list of defines, and that `--macro some.Macro.runForIos()` will be concatenated to the existing hxml string. If you don't use the `+` character, it will simply replace the previous values entirely.
@@ -106,3 +123,23 @@ app:
 Ceramic's built-in plugins are located here: https://github.com/ceramic-engine/ceramic/tree/master/plugins
 
 You can also create your own plugins and put these inside a local `plugins/` folder at the root of your project.
+
+## Hooks
+
+Execute custom scripts using build hooks
+
+```yaml
+app:
+
+    # ...
+
+    +hooks:
+        - when: end build
+          command: some/custom/command
+          args: []
+```
+
+Available hooks:
+- begin clean, end clean
+- begin build, end build
+- begin run, end run
