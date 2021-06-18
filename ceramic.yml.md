@@ -1,7 +1,5 @@
 This page explains how ceramic project files work and which options are available.
 
-⚠️ This page is still under redaction and is providing incomplete information at the moment. Working on fixing that, thank you for your patience 🙏.
-
 # Project file: ceramic.yml
 
 Project files in **ceramic** are written in [YAML markup language](http://yaml.org/).
