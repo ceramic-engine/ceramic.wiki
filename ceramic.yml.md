@@ -85,6 +85,10 @@ app:
             - some_flag_only_on_ios
 ```
 
+Note: the `+` character before `hxml` and `defines` specifies that we _append_ content to the existing settings. This means `some_flag_only_on_ios` will be added to the current list of defines, and that `--macro some.Macro.runForIos()` will be concatenated to the existing hxml string. If you don't use the `+` character, it will simply replace the previous values entirely.
+
+You can also use `-` to do the opposite: remove content from the previous values.
+
 ## Adding plugins
 
 Your ceramic project can be extended with plugins. Use `plugins` to add plugins
