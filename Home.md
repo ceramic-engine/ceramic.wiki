@@ -12,6 +12,11 @@ Getting started
 * [Using Visual Studio Code](Using-Visual-Studio-Code)
 * [Platform Setup](Platform-Setup)
 
+More resources
+
+* [Ceramic API docs](https://ceramic-engine.com/api/)
+* [Samples repository](https://github.com/ceramic-engine/ceramic-samples/)
+
 Reference
 
 * [ceramic.yml](ceramic.yml)
