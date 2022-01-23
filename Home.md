@@ -18,6 +18,6 @@ Reference
 
 More resources
 
-* [Ceramic Website](https://ceramic-engine.com/)
+* Ceramic Website: [ceramic-engine.com](https://ceramic-engine.com/)
 * [Ceramic API docs](https://ceramic-engine.com/api-docs/)
 * [Samples repository](https://github.com/ceramic-engine/ceramic-samples/)
