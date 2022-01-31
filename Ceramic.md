@@ -1,1 +1,1 @@
-The guides are now located here: https://ceramic-engine.com/guides/
+The guides are now located on the Ceramic website: https://ceramic-engine.com/guides/
